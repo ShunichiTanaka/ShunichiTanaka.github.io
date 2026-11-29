@@ -2,11 +2,65 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta http-equiv="refresh" content="0; url=../mizulog/en/" />
-  <link rel="canonical" href="../mizulog/en/" />
-  <title>Redirecting...</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Apps by Shunichi Tanaka</title>
+  <meta name="description" content="Explore mizu:log and AssetTrail, apps by Shunichi Tanaka." />
+  <link rel="alternate" hreflang="ja" href="../" />
+  <style>
+    body {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 24px 16px;
+      font-family: -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+      line-height: 1.7;
+      color: #222;
+      background: #fafafa;
+    }
+    header { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; }
+    h1, h2 { color: #2c3e50; }
+    h1 { font-size: 1.6rem; margin: 0; }
+    h2 { font-size: 1.2rem; margin: 0; }
+    a { color: #1769a6; }
+    a:hover { text-decoration: none; }
+    .intro { margin: 16px 0 24px; }
+    .app-card {
+      background: #fff;
+      border-radius: 8px;
+      padding: 20px;
+      margin: 16px 0;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.07);
+    }
+    .app-card p { margin: 8px 0 12px; }
+    .app-links { display: flex; gap: 8px 20px; flex-wrap: wrap; }
+  </style>
 </head>
 <body>
-  <p><a href="../mizulog/en/">mizu:log</a></p>
+  <header>
+    <h1>Apps by Shunichi Tanaka</h1>
+    <a href="../" lang="ja" hreflang="ja">日本語</a>
+  </header>
+  <main>
+    <p class="intro">Explore the apps.</p>
+
+    <section class="app-card" aria-labelledby="mizulog-title">
+      <h2 id="mizulog-title">mizu:log</h2>
+      <p>Track watering, record your plants' growth, and get AI plant insights.</p>
+      <nav class="app-links" aria-label="mizu:log links">
+        <a href="../mizulog/en/">About the app</a>
+        <a href="../mizulog/en/privacy.html">Privacy Policy</a>
+        <a href="../mizulog/en/support.html">Support</a>
+      </nav>
+    </section>
+
+    <section class="app-card" aria-labelledby="assettrail-title">
+      <h2 id="assettrail-title">AssetTrail</h2>
+      <p>Log your total assets and follow the trend with simple charts.</p>
+      <nav class="app-links" aria-label="AssetTrail links">
+        <a href="../asset_trail/en/">About the app</a>
+        <a href="../asset_trail/en/privacy.html">Privacy Policy</a>
+        <a href="../asset_trail/en/support.html">Support</a>
+      </nav>
+    </section>
+  </main>
 </body>
 </html>

@@ -2,54 +2,65 @@
 <html lang="ja">
 <head>
   <meta charset="UTF-8" />
-  <title>Shunichi Tanaka - Apps</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shunichi Tanaka のアプリ</title>
+  <meta name="description" content="Shunichi Tanaka のアプリ、mizu:log と AssetTrail の紹介ページです。" />
+  <link rel="alternate" hreflang="en" href="./en/" />
   <style>
     body {
       max-width: 800px;
       margin: 0 auto;
-      padding: 16px;
+      padding: 24px 16px;
       font-family: -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
       line-height: 1.7;
       color: #222;
-      background-color: #fafafa;
+      background: #fafafa;
     }
+    header { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; }
     h1, h2 { color: #2c3e50; }
-    h1 { font-size: 1.6rem; margin-top: 0; }
-    a { color: #3498db; text-decoration: none; }
-    a:hover { text-decoration: underline; }
+    h1 { font-size: 1.6rem; margin: 0; }
+    h2 { font-size: 1.2rem; margin: 0; }
+    a { color: #1769a6; }
+    a:hover { text-decoration: none; }
+    .intro { margin: 16px 0 24px; }
     .app-card {
       background: #fff;
       border-radius: 8px;
       padding: 20px;
       margin: 16px 0;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.07);
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.07);
     }
-    .app-card h2 { margin-top: 0; font-size: 1.2rem; }
-    .app-links { margin-top: 8px; display: flex; gap: 16px; flex-wrap: wrap; }
-    .app-links a { font-size: 0.9rem; }
+    .app-card p { margin: 8px 0 12px; }
+    .app-links { display: flex; gap: 8px 20px; flex-wrap: wrap; }
   </style>
 </head>
 <body>
-  <h1>Apps</h1>
+  <header>
+    <h1>Shunichi Tanaka のアプリ</h1>
+    <a href="./en/" lang="en" hreflang="en">English</a>
+  </header>
+  <main>
+    <p class="intro">公開中のアプリをご紹介します。</p>
 
-  <div class="app-card">
-    <h2>mizu:log</h2>
-    <p>観葉植物の水やり管理・成長記録・AI診断アプリ</p>
-    <div class="app-links">
-      <a href="./mizulog/">ホーム</a>
-      <a href="./mizulog/privacy.html">プライバシーポリシー</a>
-      <a href="./mizulog/support.html">サポート</a>
-    </div>
-  </div>
+    <section class="app-card" aria-labelledby="mizulog-title">
+      <h2 id="mizulog-title">mizu:log</h2>
+      <p>観葉植物の水やり管理・成長記録・AI診断ができるアプリ。</p>
+      <nav class="app-links" aria-label="mizu:log のリンク">
+        <a href="./mizulog/">アプリの紹介</a>
+        <a href="./mizulog/privacy.html">プライバシーポリシー</a>
+        <a href="./mizulog/support.html">サポート</a>
+      </nav>
+    </section>
 
-  <div class="app-card">
-    <h2>asset:trail</h2>
-    <p>Coming soon.</p>
-    <div class="app-links">
-      <a href="./asset_trail/privacy.html">プライバシーポリシー</a>
-      <a href="./asset_trail/support.html">サポート</a>
-    </div>
-  </div>
+    <section class="app-card" aria-labelledby="assettrail-title">
+      <h2 id="assettrail-title">AssetTrail - 資産管理</h2>
+      <p>毎日の総資産額を記録し、グラフで推移を振り返るアプリ。</p>
+      <nav class="app-links" aria-label="AssetTrail のリンク">
+        <a href="./asset_trail/">アプリの紹介</a>
+        <a href="./asset_trail/privacy.html">プライバシーポリシー</a>
+        <a href="./asset_trail/support.html">サポート</a>
+      </nav>
+    </section>
+  </main>
 </body>
 </html>
