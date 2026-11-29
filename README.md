@@ -1,86 +1,16 @@
-# mizu:log – Plant Watering Tracker
+# Shunichi Tanaka のアプリ / Apps by Shunichi Tanaka
 
-A simple and intuitive plant watering app that helps you never forget to water your plants.
+このリポジトリは、mizu:log と AssetTrail の公式サイト、サポートページ、プライバシーポリシーを公開しています。
 
-Perfect for houseplants, succulents, herbs, and small indoor gardens.
+This repository hosts the websites, support pages, and privacy policies for mizu:log and AssetTrail.
 
----
+| アプリ / App | 概要 / Description | 日本語 | English |
+| --- | --- | --- | --- |
+| mizu:log | 観葉植物の水やり管理・成長記録・AI診断 / Plant watering, growth tracking, and AI plant insights | [公式サイト](https://shunichitanaka.github.io/mizulog/) | [Website](https://shunichitanaka.github.io/mizulog/en/) |
+| AssetTrail | 毎日の総資産額を記録し、グラフで推移を振り返る / Log total assets and review the trend in charts | [公式サイト](https://shunichitanaka.github.io/asset_trail/) | [Website](https://shunichitanaka.github.io/asset_trail/en/) |
 
-## 🌿 Features
+## ページ / Pages
 
-### Watering reminders
-- Set a watering schedule for each plant
-- Automatically calculates the next watering date
-- Get notified so you never forget
-- Advance reminders (1–2 days before)
-
-### Plant management
-- Save plant name, type, and location
-- Add photos to track growth
-- Keep notes for care tips
-- Check last and next watering dates at a glance
-
-### Easy organization
-- Automatically sorted by watering priority
-- Organize by location (living room, bedroom, etc.)
-- View watering history
-- Manage multiple plants effortlessly
-
-### Simple & clean design
-- Easy to use for beginners
-- Dark mode supported
-- Designed following iOS guidelines
-- Works offline
-
----
-
-## 🌱 Who it's for
-
-- People who often forget to water plants  
-- Houseplant lovers  
-- Users managing multiple plants  
-- Anyone who wants to track plant growth  
-- Beginners in plant care  
-
----
-
-## 📱 How to use
-
-1. Add your plant  
-2. Set watering cycle  
-3. Tap to record watering  
-4. Get notified and enjoy your plant growth  
-
----
-
-## 🔒 Privacy
-
-- All data is stored locally on your device  
-- No cloud sync  
-- No data collection  
-- iCloud backup supported (iOS)
-
----
-
-## 📩 Support
-
-Contact: mizulog.info@gmail.com
-
----
-
-## 🇯🇵 日本語
-
-観葉植物の水やりを記録・管理できるシンプルなアプリです。  
-植物ごとに水やりタイミングを設定し、通知でお知らせします。
-
-- 水やり忘れ防止  
-- 写真・メモで成長記録  
-- シンプルで使いやすい設計  
-
----
-
-## 🔗 Links
-
-- App Store: https://apps.apple.com/app/id6755391249
-- Website: https://shunichitanaka.github.io/en/
-- Privacy Policy: https://shunichitanaka.github.io/privacy.html
+- [アプリ一覧 / App directory](https://shunichitanaka.github.io/) ([English](https://shunichitanaka.github.io/en/))
+- mizu:log: [プライバシーポリシー](https://shunichitanaka.github.io/mizulog/privacy.html) · [サポート](https://shunichitanaka.github.io/mizulog/support.html) · [Privacy Policy](https://shunichitanaka.github.io/mizulog/en/privacy.html) · [Support](https://shunichitanaka.github.io/mizulog/en/support.html)
+- AssetTrail: [プライバシーポリシー](https://shunichitanaka.github.io/asset_trail/privacy.html) · [サポート](https://shunichitanaka.github.io/asset_trail/support.html) · [Privacy Policy](https://shunichitanaka.github.io/asset_trail/en/privacy.html) · [Support](https://shunichitanaka.github.io/asset_trail/en/support.html)
